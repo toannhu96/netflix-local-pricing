@@ -1,0 +1,62 @@
+{
+  "netflix": {
+    "url": "https://help.netflix.com/en/node/24926",
+    "countries": "us,il,ar,tr,vn,my,th,ph,za,ec,pk,in",
+    "plan": "Standard",
+    "period": "month"
+  },
+  "spotify": {
+    "url": "https://www.spotify.com/premium/",
+    "countries": "us,il,ar,tr,vn,my,th,ph,za,ec,pk,in",
+    "plan": "Premium Individual",
+    "period": "month"
+  },
+  "steam": {
+    "url": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+    "countries": "us,za,vn",
+    "plan": "Stardew Valley",
+    "period": "one_time"
+  },
+  "download": {
+    "url": "https://www.ableton.com/en/shop/live/",
+    "countries": "us,vn",
+    "plan": "Live 12 Intro",
+    "period": "one_time"
+  },
+  "app": {
+    "url": "https://apps.apple.com/app/id570060128",
+    "countries": "us,my,vn",
+    "plan": "Barrel of Gems (1200)",
+    "period": "one_time"
+  },
+  "tour": {
+    "url": "https://www.viator.com/tours/Paris/Bateaux-Parisiens-Seine-River-Sightseeing-Cruise/d479-5756SIGHTSEEING",
+    "countries": "us,ec,vn",
+    "plan": "Paris Seine River Sightseeing Cruise with Commentary by Bateaux Parisiens",
+    "period": "one_time"
+  },
+  "hotel": {
+    "url": "https://www.booking.com/hotel/th/ibis-bangkok-reverside.html?checkin=2027-03-16&checkout=2027-03-17&group_adults=2&no_rooms=1&group_children=0",
+    "countries": "us,th,vn",
+    "plan": "Triple, city view, 1 full bed, non-refundable, no breakfast",
+    "period": "one_time"
+  },
+  "ebooks": {
+    "url": "https://play.google.com/store/books/details/James_Clear_Atomic_Habits?id=lFhbDwAAQBAJ",
+    "countries": "us,pk,vn",
+    "plan": "Ebook",
+    "period": "one_time"
+  },
+  "air": {
+    "url": "https://www.kayak.com/flights/DEL-BOM/2027-03-16?sort=price_a",
+    "countries": "us,in,vn",
+    "plan": "IndiGo Economy",
+    "period": "one_time"
+  },
+  "premium": {
+    "url": "https://www.pornhubpremium.com/",
+    "countries": "us,il",
+    "plan": "Pornhub Premium",
+    "period": "month"
+  }
+}

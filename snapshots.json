@@ -1,0 +1,542 @@
+{
+  "netflix": {
+    "retrievedAt": "2026-12-21T02:41:52.809Z",
+    "url": "https://help.netflix.com/en/node/24926",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "il",
+        "status": "priced"
+      },
+      {
+        "country": "ar",
+        "status": "priced"
+      },
+      {
+        "country": "tr",
+        "status": "priced"
+      },
+      {
+        "country": "vn",
+        "status": "priced"
+      },
+      {
+        "country": "my",
+        "status": "priced"
+      },
+      {
+        "country": "th",
+        "status": "priced"
+      },
+      {
+        "country": "ph",
+        "status": "priced"
+      },
+      {
+        "country": "za",
+        "status": "priced"
+      },
+      {
+        "country": "ec",
+        "status": "priced"
+      },
+      {
+        "country": "pk",
+        "status": "priced"
+      },
+      {
+        "country": "in",
+        "status": "priced"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Standard",
+        "period": "month",
+        "prices": {
+          "us": {
+            "amount": 19.99,
+            "currency": "USD",
+            "usd": 19.99
+          },
+          "il": {
+            "amount": 54.9,
+            "currency": "ILS",
+            "usd": 16.53
+          },
+          "ar": {
+            "amount": 14999,
+            "currency": "ARS",
+            "usd": 9.24
+          },
+          "tr": {
+            "amount": 389.99,
+            "currency": "TRY",
+            "usd": 7.59
+          },
+          "vn": {
+            "amount": 262000,
+            "currency": "VND",
+            "usd": 10.07
+          },
+          "my": {
+            "amount": 55.9,
+            "currency": "MYR",
+            "usd": 13.35
+          },
+          "th": {
+            "amount": 349,
+            "currency": "THB",
+            "usd": 10.2
+          },
+          "ph": {
+            "amount": 449,
+            "currency": "PHP",
+            "usd": 7
+          },
+          "za": {
+            "amount": 179,
+            "currency": "ZAR",
+            "usd": 10.09
+          },
+          "ec": {
+            "amount": 8.99,
+            "currency": "USD",
+            "usd": 8.99
+          },
+          "pk": {
+            "amount": 800,
+            "currency": "PKR",
+            "usd": 2.89
+          },
+          "in": {
+            "amount": 499,
+            "currency": "INR",
+            "usd": 5.4
+          }
+        }
+      }
+    ]
+  },
+  "spotify": {
+    "retrievedAt": "2026-12-21T02:42:22.818Z",
+    "url": "https://www.spotify.com/premium/",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "il",
+        "status": "priced"
+      },
+      {
+        "country": "ar",
+        "status": "priced"
+      },
+      {
+        "country": "tr",
+        "status": "priced"
+      },
+      {
+        "country": "vn",
+        "status": "priced"
+      },
+      {
+        "country": "my",
+        "status": "priced"
+      },
+      {
+        "country": "th",
+        "status": "priced"
+      },
+      {
+        "country": "ph",
+        "status": "priced"
+      },
+      {
+        "country": "za",
+        "status": "priced"
+      },
+      {
+        "country": "ec",
+        "status": "priced"
+      },
+      {
+        "country": "pk",
+        "status": "priced"
+      },
+      {
+        "country": "in",
+        "status": "priced"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Premium Individual",
+        "period": "month",
+        "prices": {
+          "us": {
+            "amount": 12.99,
+            "currency": "USD",
+            "usd": 12.99
+          },
+          "il": {
+            "amount": 23.9,
+            "currency": "ILS",
+            "usd": 7.2
+          },
+          "ar": {
+            "amount": 4499,
+            "currency": "ARS",
+            "usd": 2.77
+          },
+          "tr": {
+            "amount": 115,
+            "currency": "TRY",
+            "usd": 2.24
+          },
+          "vn": {
+            "amount": 65,
+            "currency": "VND",
+            "usd": 0
+          },
+          "my": {
+            "amount": 17.5,
+            "currency": "MYR",
+            "usd": 4.18
+          },
+          "th": {
+            "amount": 149,
+            "currency": "THB",
+            "usd": 4.35
+          },
+          "ph": {
+            "amount": 169,
+            "currency": "PHP",
+            "usd": 2.63
+          },
+          "za": {
+            "amount": 69.99,
+            "currency": "ZAR",
+            "usd": 3.94
+          },
+          "ec": {
+            "amount": 6.99,
+            "currency": "USD",
+            "usd": 6.99
+          },
+          "pk": {
+            "amount": 379,
+            "currency": "PKR",
+            "usd": 1.37
+          },
+          "in": {
+            "amount": 139,
+            "currency": "INR",
+            "usd": 1.5
+          }
+        }
+      }
+    ]
+  },
+  "steam": {
+    "retrievedAt": "2026-12-21T02:42:58.867Z",
+    "url": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "za",
+        "status": "priced"
+      },
+      {
+        "country": "vn",
+        "status": "unavailable",
+        "reason": "website_access_error"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Stardew Valley",
+        "period": "one_time",
+        "prices": {
+          "us": {
+            "amount": 8.99,
+            "currency": "USD",
+            "usd": 8.99
+          },
+          "za": {
+            "amount": 95.4,
+            "currency": "ZAR",
+            "usd": 5.38
+          }
+        }
+      }
+    ]
+  },
+  "download": {
+    "retrievedAt": "2026-12-21T02:44:51.287Z",
+    "url": "https://www.ableton.com/en/shop/live/",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "vn",
+        "status": "priced"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Live 12 Intro",
+        "period": "one_time",
+        "prices": {
+          "us": {
+            "amount": 79,
+            "currency": "USD",
+            "usd": 79
+          },
+          "vn": {
+            "amount": 79,
+            "currency": "USD",
+            "usd": 79
+          }
+        }
+      }
+    ]
+  },
+  "app": {
+    "retrievedAt": "2026-12-21T02:44:45.477Z",
+    "url": "https://apps.apple.com/app/id570060128",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "my",
+        "status": "priced"
+      },
+      {
+        "country": "vn",
+        "status": "priced"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Barrel of Gems (1200)",
+        "period": "one_time",
+        "prices": {
+          "us": {
+            "amount": 4.99,
+            "currency": "USD",
+            "usd": 4.99
+          },
+          "my": {
+            "amount": 4.99,
+            "currency": "USD",
+            "usd": 4.99
+          },
+          "vn": {
+            "amount": 4.99,
+            "currency": "USD",
+            "usd": 4.99
+          }
+        }
+      }
+    ]
+  },
+  "tour": {
+    "retrievedAt": "2026-12-21T02:44:33.401Z",
+    "url": "https://www.viator.com/tours/Paris/Bateaux-Parisiens-Seine-River-Sightseeing-Cruise/d479-5756SIGHTSEEING",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "ec",
+        "status": "priced"
+      },
+      {
+        "country": "vn",
+        "status": "priced"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Paris Seine River Sightseeing Cruise with Commentary by Bateaux Parisiens",
+        "period": "one_time",
+        "prices": {
+          "us": {
+            "amount": 19.57,
+            "currency": "USD",
+            "usd": 19.57
+          },
+          "ec": {
+            "amount": 19.57,
+            "currency": "USD",
+            "usd": 19.57
+          },
+          "vn": {
+            "amount": 19.57,
+            "currency": "USD",
+            "usd": 19.57
+          }
+        }
+      }
+    ]
+  },
+  "hotel": {
+    "retrievedAt": "2026-12-21T02:44:13.852Z",
+    "url": "https://www.booking.com/hotel/th/ibis-bangkok-reverside.html?checkin=2027-03-16&checkout=2027-03-17&group_adults=2&no_rooms=1&group_children=0",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "th",
+        "status": "unavailable",
+        "reason": "no_price_found"
+      },
+      {
+        "country": "vn",
+        "status": "unavailable",
+        "reason": "timed_out"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Triple, city view, 1 full bed, non-refundable, no breakfast",
+        "period": "one_time",
+        "prices": {
+          "us": {
+            "amount": 52,
+            "currency": "USD",
+            "usd": 52
+          }
+        }
+      }
+    ]
+  },
+  "ebooks": {
+    "retrievedAt": "2026-12-21T02:43:28.421Z",
+    "url": "https://play.google.com/store/books/details/James_Clear_Atomic_Habits?id=lFhbDwAAQBAJ",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "pk",
+        "status": "unavailable",
+        "reason": "website_blocked"
+      },
+      {
+        "country": "vn",
+        "status": "priced"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Ebook",
+        "period": "one_time",
+        "prices": {
+          "us": {
+            "amount": 12.99,
+            "currency": "USD",
+            "usd": 12.99
+          },
+          "vn": {
+            "amount": 295728,
+            "currency": "VND",
+            "usd": 11.36
+          }
+        }
+      }
+    ]
+  },
+  "air": {
+    "retrievedAt": "2026-12-21T02:45:29.605Z",
+    "url": "https://www.kayak.com/flights/DEL-BOM/2027-03-16?sort=price_a",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "in",
+        "status": "unavailable",
+        "reason": "no_price_found"
+      },
+      {
+        "country": "vn",
+        "status": "unavailable",
+        "reason": "no_price_found"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "IndiGo Economy",
+        "period": "one_time",
+        "prices": {
+          "us": {
+            "amount": 72,
+            "currency": "USD",
+            "usd": 72
+          }
+        }
+      }
+    ]
+  },
+  "premium": {
+    "retrievedAt": "2026-12-21T02:45:38.166Z",
+    "url": "https://www.pornhubpremium.com/",
+    "fxNote": "Approximate USD conversions using ExchangeRate-API rates from 19 Dec 2026.",
+    "countries": [
+      {
+        "country": "us",
+        "status": "priced"
+      },
+      {
+        "country": "il",
+        "status": "priced"
+      }
+    ],
+    "plans": [
+      {
+        "plan": "Pornhub Premium",
+        "period": "month",
+        "prices": {
+          "us": {
+            "amount": 9.99,
+            "currency": "USD",
+            "usd": 9.99
+          },
+          "il": {
+            "amount": 9.99,
+            "currency": "USD",
+            "usd": 9.99
+          }
+        }
+      }
+    ]
+  }
+}

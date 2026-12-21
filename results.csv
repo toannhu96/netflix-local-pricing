@@ -1,0 +1,47 @@
+﻿example,country,plan,period,raw_amount,currency,raw_usd_estimate,comparison_status,retrieved_utc,fx_date,target_url,verification_url
+netflix,PK,Standard,month,800,PKR,2.89,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/pk
+netflix,IN,Standard,month,499,INR,5.4,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/in
+netflix,PH,Standard,month,449,PHP,7,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/ph
+netflix,TR,Standard,month,389.99,TRY,7.59,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/tr
+netflix,EC,Standard,month,8.99,USD,8.99,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/ec
+netflix,AR,Standard,month,14999,ARS,9.24,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/ar
+netflix,VN,Standard,month,262000,VND,10.07,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/vn
+netflix,ZA,Standard,month,179,ZAR,10.09,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/za
+netflix,TH,Standard,month,349,THB,10.2,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/th
+netflix,MY,Standard,month,55.9,MYR,13.35,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/my
+netflix,IL,Standard,month,54.9,ILS,16.53,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/il
+netflix,US,Standard,month,19.99,USD,19.99,listed,2026-12-21T02:41:52.809Z,2026-12-19,https://help.netflix.com/en/node/24926,https://help.netflix.com/en/node/24926/us
+spotify,PK,Premium Individual,month,379,PKR,1.37,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,IN,Premium Individual,month,139,INR,1.5,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,TR,Premium Individual,month,115,TRY,2.24,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,PH,Premium Individual,month,169,PHP,2.63,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,https://www.spotify.com/ph-en/premium/
+spotify,AR,Premium Individual,month,4499,ARS,2.77,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,ZA,Premium Individual,month,69.99,ZAR,3.94,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,MY,Premium Individual,month,17.5,MYR,4.18,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,TH,Premium Individual,month,149,THB,4.35,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,EC,Premium Individual,month,6.99,USD,6.99,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,IL,Premium Individual,month,23.9,ILS,7.2,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,US,Premium Individual,month,12.99,USD,12.99,listed,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,
+spotify,VN,Premium Individual,month,65,VND,0,review,2026-12-21T02:42:22.818Z,2026-12-19,https://www.spotify.com/premium/,https://www.spotify.com/vn-vi/premium/
+steam,ZA,Stardew Valley,one_time,95.4,ZAR,5.38,listed,2026-12-21T02:42:58.867Z,2026-12-19,https://store.steampowered.com/app/413150/Stardew_Valley/,
+steam,US,Stardew Valley,one_time,8.99,USD,8.99,listed,2026-12-21T02:42:58.867Z,2026-12-19,https://store.steampowered.com/app/413150/Stardew_Valley/,
+steam,VN,Stardew Valley,one_time,,,,website_access_error,2026-12-21T02:42:58.867Z,2026-12-19,https://store.steampowered.com/app/413150/Stardew_Valley/,
+download,US,Live 12 Intro,one_time,79,USD,79,listed,2026-12-21T02:44:51.287Z,2026-12-19,https://www.ableton.com/en/shop/live/,
+download,VN,Live 12 Intro,one_time,79,USD,79,listed,2026-12-21T02:44:51.287Z,2026-12-19,https://www.ableton.com/en/shop/live/,
+app,US,Barrel of Gems (1200),one_time,4.99,USD,4.99,listed,2026-12-21T02:44:45.477Z,2026-12-19,https://apps.apple.com/app/id570060128,
+app,MY,Barrel of Gems (1200),one_time,4.99,USD,4.99,listed,2026-12-21T02:44:45.477Z,2026-12-19,https://apps.apple.com/app/id570060128,
+app,VN,Barrel of Gems (1200),one_time,4.99,USD,4.99,listed,2026-12-21T02:44:45.477Z,2026-12-19,https://apps.apple.com/app/id570060128,
+tour,US,Paris Seine River Sightseeing Cruise with Commentary by Bateaux Parisiens,one_time,19.57,USD,19.57,listed,2026-12-21T02:44:33.401Z,2026-12-19,https://www.viator.com/tours/Paris/Bateaux-Parisiens-Seine-River-Sightseeing-Cruise/d479-5756SIGHTSEEING,
+tour,EC,Paris Seine River Sightseeing Cruise with Commentary by Bateaux Parisiens,one_time,19.57,USD,19.57,listed,2026-12-21T02:44:33.401Z,2026-12-19,https://www.viator.com/tours/Paris/Bateaux-Parisiens-Seine-River-Sightseeing-Cruise/d479-5756SIGHTSEEING,
+tour,VN,Paris Seine River Sightseeing Cruise with Commentary by Bateaux Parisiens,one_time,19.57,USD,19.57,listed,2026-12-21T02:44:33.401Z,2026-12-19,https://www.viator.com/tours/Paris/Bateaux-Parisiens-Seine-River-Sightseeing-Cruise/d479-5756SIGHTSEEING,
+hotel,US,"Triple, city view, 1 full bed, non-refundable, no breakfast",one_time,52,USD,52,listed,2026-12-21T02:44:13.852Z,2026-12-19,https://www.booking.com/hotel/th/ibis-bangkok-reverside.html?checkin=2027-03-16&checkout=2027-03-17&group_adults=2&no_rooms=1&group_children=0,
+hotel,TH,"Triple, city view, 1 full bed, non-refundable, no breakfast",one_time,,,,no_price_found,2026-12-21T02:44:13.852Z,2026-12-19,https://www.booking.com/hotel/th/ibis-bangkok-reverside.html?checkin=2027-03-16&checkout=2027-03-17&group_adults=2&no_rooms=1&group_children=0,
+hotel,VN,"Triple, city view, 1 full bed, non-refundable, no breakfast",one_time,,,,timed_out,2026-12-21T02:44:13.852Z,2026-12-19,https://www.booking.com/hotel/th/ibis-bangkok-reverside.html?checkin=2027-03-16&checkout=2027-03-17&group_adults=2&no_rooms=1&group_children=0,
+ebooks,VN,Ebook,one_time,295728,VND,11.36,listed,2026-12-21T02:43:28.421Z,2026-12-19,https://play.google.com/store/books/details/James_Clear_Atomic_Habits?id=lFhbDwAAQBAJ,
+ebooks,US,Ebook,one_time,12.99,USD,12.99,listed,2026-12-21T02:43:28.421Z,2026-12-19,https://play.google.com/store/books/details/James_Clear_Atomic_Habits?id=lFhbDwAAQBAJ,
+ebooks,PK,Ebook,one_time,,,,website_blocked,2026-12-21T02:43:28.421Z,2026-12-19,https://play.google.com/store/books/details/James_Clear_Atomic_Habits?id=lFhbDwAAQBAJ,
+air,US,IndiGo Economy,one_time,72,USD,72,listed,2026-12-21T02:45:29.605Z,2026-12-19,https://www.kayak.com/flights/DEL-BOM/2027-03-16?sort=price_a,
+air,IN,IndiGo Economy,one_time,,,,no_price_found,2026-12-21T02:45:29.605Z,2026-12-19,https://www.kayak.com/flights/DEL-BOM/2027-03-16?sort=price_a,
+air,VN,IndiGo Economy,one_time,,,,no_price_found,2026-12-21T02:45:29.605Z,2026-12-19,https://www.kayak.com/flights/DEL-BOM/2027-03-16?sort=price_a,
+premium,US,Pornhub Premium,month,9.99,USD,9.99,listed,2026-12-21T02:45:38.166Z,2026-12-19,https://www.pornhubpremium.com/,
+premium,IL,Pornhub Premium,month,9.99,USD,9.99,listed,2026-12-21T02:45:38.166Z,2026-12-19,https://www.pornhubpremium.com/,
